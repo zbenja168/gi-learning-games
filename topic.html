@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Topic — GI Learning Games</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>" />
+</head>
+<body data-page="topic">
+
+  <header class="hexband">
+    <div class="container">
+      <nav class="topbar">
+        <a class="back" href="index.html">← All topics</a>
+        <span class="spacer" style="flex:1"></span>
+        <span class="brand" style="font-size:1rem">
+          <span class="logo" style="width:30px;height:30px;flex-basis:30px;font-size:.9rem">GI</span>
+          GI Learning Games
+        </span>
+      </nav>
+
+      <div class="topic-head" id="topicRoot">
+        <span class="eyebrow" id="tEyebrow">Study Module</span>
+        <h1 id="tTitle">Loading…</h1>
+        <p id="tSub"></p>
+        <p class="muted" id="tMeta" style="margin-top:8px;font-size:.85rem"></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="lo-box hidden" id="loBox">
+      <h4>Learning objectives</h4>
+      <ol id="loList"></ol>
+    </div>
+
+    <div class="gametabs" id="gametabs"></div>
+    <div class="game-shell" id="gameMount"></div>
+
+    <p class="muted center" style="margin:26px 0 60px;font-size:.82rem">
+      Tip: your best score on each game is saved on this device. Replay any game to beat it.
+    </p>
+  </main>
+
+  <script>
+    // topic data files assign into window.GI_TOPICS[id]; load the one requested.
+    (function () {
+      var id = new URLSearchParams(location.search).get("topic");
+      window.GI_TOPICS = window.GI_TOPICS || {};
+      if (id && /^tab_\d+$/.test(id)) {
+        document.write('<scr' + 'ipt src="data/' + id + '.js"></scr' + 'ipt>');
+      }
+    })();
+  </script>
+  <script src="data/diagrams.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

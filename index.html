@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GI Learning Games — Interactive Gastrointestinal Study</title>
+  <meta name="description" content="Interactive games — drag & drop, matching, quizzes and more — for every Gastrointestinal system topic." />
+  <link rel="preconnect" href="#" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>" />
+</head>
+<body data-page="hub">
+
+  <header class="hexband">
+    <div class="container">
+      <nav class="nav">
+        <span class="brand">
+          <span class="logo">GI</span>
+          <span>GI Learning Games<small>Gastrointestinal System</small></span>
+        </span>
+        <span class="spacer"></span>
+        <a class="pill-link" href="#library">Browse topics</a>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow">Interactive Study Suite</span>
+        <h1>Master the GI system, one game at a time.</h1>
+        <p class="lead">Turn dense gastrointestinal readings into active recall. Every topic comes with four
+          ways to practice — sort, match, a topic-specific challenge, and a full practice quiz — so the
+          material actually sticks.</p>
+        <div class="stats">
+          <div class="stat"><b id="statTopics">31</b><span>Topics</span></div>
+          <div class="stat"><b id="statGames">124</b><span>Mini-games</span></div>
+          <div class="stat"><b>4</b><span>Game types each</span></div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container" id="library">
+    <div class="toolbar">
+      <label class="search">
+        <span>🔍</span>
+        <input id="searchInput" type="search" placeholder="Search topics — e.g. esophagus, pancreas, absorption…" />
+      </label>
+      <span class="count-note" id="countNote"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      <p>Built for active learning of the Gastrointestinal system. Game content is generated from the
+      source study bricks for educational practice. Not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="data/index.js"></script>
+  <script src="data/diagrams.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

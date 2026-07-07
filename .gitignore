@@ -1,0 +1,15 @@
+# Source study PDFs (large binaries) — the games are generated from these.
+# Remove this line if you WANT the source PDFs committed to the repo.
+*.pdf
+
+# Local Claude Code / editor settings
+.claude/
+
+# GitHub Actions workflow (needs the `workflow` OAuth scope to push).
+# Kept locally for optional Actions-based deploy; Pages deploys from the main branch by default.
+.github/workflows/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+desktop.ini
